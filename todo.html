@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body img src="C:\Users\VIGNESH M\Downloads\education-concept-student-studying-brainstorming-campus-concept-close-up-students-discussing-their-subject-books-textbooks-selective-focus-scaled-1.jpg">
+
+<form id="studentForm">
+<h1 style="text-align:center;">STUDENT FORM</h1>
+    <table border="2" align="center">
+        <tr>
+            <td>Name</td>
+            <td><input type="text" id="name" placeholder="Enter Your Name"></td>
+        </tr>
+
+        <tr>
+            <td>Age</td>
+            <td><input type="number" id="age" placeholder="Enter Your Age"></td>
+        </tr>
+
+        <tr>
+            <td>Gender</td>
+            <td>
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+            </td>
+        </tr>
+
+        <tr>
+            <td>Course</td>
+            <td>
+                <select id="course">
+                    <option>Python Programming</option>
+                    <option>JavaScript</option>
+                    <option>HTML</option>
+                    <option>CSS</option>
+                    <option>SQL</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Email</td>
+            <td><input type="email" id="email" placeholder="abc@gmail.com"></td>
+        </tr>
+
+        <tr>
+            <td colspan="2" style="text-align:center;">
+                <button onclick="saveData(event)">Save</button>
+            </td>
+        </tr>
+    </table>
+</form>
+
+<br>
+
+<table border="2" align="center" id="t2">
+    <tr>
+        <th>NAME</th>
+        <th>AGE</th>
+        <th>COURSE</th>
+        <th>GENDER</th>
+        <th>EMAIL</th>
+        <th>ACTION</th>
+    </tr>
+</table>
+
+<script src="script2.js"></script>
+
+</body>
+</html>
+ 
